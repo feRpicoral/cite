@@ -22,5 +22,6 @@ export default defineConfig({
   datasource: { url: migrationUrl },
   migrations: {
     path: "prisma/migrations",
+    seed: "tsx prisma/seed.ts",
   },
 });

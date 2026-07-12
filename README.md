@@ -88,6 +88,15 @@ yarn dlx inngest-cli@latest dev
 
 Open [http://localhost:3000](http://localhost:3000), sign up, create your org, and upload a document.
 
+### 6. Seed demo data (optional)
+
+```bash
+yarn seed                        # interactive user picker
+DEMO_USER_ID=<uuid> yarn seed    # non-interactive
+```
+
+Populates the selected user's workspace with a fabricated employee-handbook PDF (uploaded to Storage and fully indexed), cited conversations, comment threads, citation audits, and a pending invite, so every screen has data to demo. Chunks are embedded through the real Voyage pipeline (`VOYAGE_API_KEY` required); no Anthropic tokens are spent. Idempotent: re-running replaces the demo org's data.
+
 ## Project layout
 
 ```
